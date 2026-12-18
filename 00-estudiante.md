@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** lagutt gabriela
+- **Tecnicatura:**  Comercio Exterior 
+- **Cohorte / turno:** intensivo
+- **Fecha:** 18/12/2026
